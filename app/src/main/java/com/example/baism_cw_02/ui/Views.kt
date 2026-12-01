@@ -43,7 +43,7 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text("Dane osobowe", style = MaterialTheme.typography.headlineMedium)
+        Text("Testowa apka", style = MaterialTheme.typography.headlineMedium)
         Button(onClick = { onNavigate(Routes.ADD) }, modifier = Modifier.fillMaxWidth()) {
             Text("Dodaj osobę")
         }
